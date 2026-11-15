@@ -7,22 +7,22 @@ namespace Composer\Autoload;
 class ComposerStaticInita21d1f93de4e18f6084492a2be69518d
 {
     public static $prefixLengthsPsr4 = array (
-        'M' => 
+        'M' =>
         array (
             'Masterminds\\' => 12,
         ),
-        'F' => 
+        'F' =>
         array (
             'FlorianBrinkmann\\LazyLoadResponsiveImages\\' => 42,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Masterminds\\' => 
+        'Masterminds\\' =>
         array (
             0 => __DIR__ . '/..' . '/masterminds/html5/src',
         ),
-        'FlorianBrinkmann\\LazyLoadResponsiveImages\\' => 
+        'FlorianBrinkmann\\LazyLoadResponsiveImages\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),

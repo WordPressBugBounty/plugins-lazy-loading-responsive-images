@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'florianbrinkmann/lazy-loading-responsive-images',
-        'pretty_version' => '8.2.0',
-        'version' => '8.2.0.0',
-        'reference' => 'a48ef29925d97c95258d264e05491a76848f01b3',
+        'pretty_version' => '8.2.1',
+        'version' => '8.2.1.0',
+        'reference' => 'a001fac0a265a004a612c52b281cf23b9be42752',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'florianbrinkmann/lazy-loading-responsive-images' => array(
-            'pretty_version' => '8.2.0',
-            'version' => '8.2.0.0',
-            'reference' => 'a48ef29925d97c95258d264e05491a76848f01b3',
+            'pretty_version' => '8.2.1',
+            'version' => '8.2.1.0',
+            'reference' => 'a001fac0a265a004a612c52b281cf23b9be42752',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
